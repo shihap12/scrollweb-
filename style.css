@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui;
+}
+body {
+  background: linear-gradient(#200016, #10001f);
+
+  height: 100vh;
+  width: 100vw;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+header {
+  position: absolute;
+  width: 100%;
+  margin: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+.logo {
+  text-transform: uppercase;
+  font-size: 30px;
+}
+header ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+}
+header ul li {
+  margin-right: 30px;
+}
+header ul li :hover,
+.active {
+  background-color: white;
+  border-radius: 20px;
+  color: black;
+}
+header ul li a {
+  padding: 6px 15px;
+  text-transform: capitalize;
+}
+.main {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.main::after {
+  content: " ";
+  position: absolute;
+  height: 100px;
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient( to top,#200016,transparent);
+}
+.main img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#moon {
+  mix-blend-mode: screen;
+  transform: translateY(80px);
+}
+.shihap {
+  color: white;
+  font-size: 25px;
+  text-transform: uppercase;
+  transform: translateY(-140px);
+}
+.contaet {
+  color: white;
+  padding: 30px;
+}
+.contaet h2 {
+  margin: 20px;
+  font-size: 30px;
+}
+.contaet p {
+  margin: 20px;
+}
